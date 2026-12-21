@@ -324,6 +324,7 @@
             <mxPoint x="-200" y="380" as="sourcePoint" />
             <mxPoint x="-170" y="350" as="targetPoint" />
             <Array as="points">
+              <mxPoint x="-220" y="380" />
               <mxPoint x="-200" y="380" />
             </Array>
           </mxGeometry>
