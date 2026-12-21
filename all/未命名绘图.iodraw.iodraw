@@ -99,7 +99,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-43" value="商品" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="180" y="340" width="80" height="60" as="geometry" />
+          <mxGeometry x="180" y="320" width="80" height="60" as="geometry" />
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-45" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" target="oCt2cY8mjBfgLWMCuckj-59">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
@@ -110,7 +110,7 @@
         <mxCell id="oCt2cY8mjBfgLWMCuckj-46" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="160" y="470" as="sourcePoint" />
-            <mxPoint x="220" y="400" as="targetPoint" />
+            <mxPoint x="220" y="390" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-47" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="oCt2cY8mjBfgLWMCuckj-43">
@@ -131,7 +131,7 @@
             <mxPoint x="475" y="470" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oCt2cY8mjBfgLWMCuckj-51" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-43">
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-51" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-43" target="oCt2cY8mjBfgLWMCuckj-62">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="420" y="480" as="sourcePoint" />
             <mxPoint x="320" y="370" as="targetPoint" />
