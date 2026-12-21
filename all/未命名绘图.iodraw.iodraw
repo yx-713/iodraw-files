@@ -321,8 +321,11 @@
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-143" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="80" y="320" as="sourcePoint" />
-            <mxPoint x="130" y="270" as="targetPoint" />
+            <mxPoint x="-210" y="420" as="sourcePoint" />
+            <mxPoint x="-160" y="370" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-190" y="400" />
+            </Array>
           </mxGeometry>
         </mxCell>
       </root>
