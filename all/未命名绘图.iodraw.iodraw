@@ -228,7 +228,7 @@
           <mxGeometry x="470" y="150" width="80" height="40" as="geometry" />
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-83" value="订单状态" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="370" y="190" width="80" height="40" as="geometry" />
+          <mxGeometry x="440" y="190" width="80" height="40" as="geometry" />
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-88" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-43" target="oCt2cY8mjBfgLWMCuckj-64">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
@@ -240,7 +240,7 @@
           <mxGeometry x="180" y="190" width="80" height="80" as="geometry" />
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-80" value="订单" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="330" y="200" width="80" height="60" as="geometry" />
+          <mxGeometry x="300" y="180" width="80" height="60" as="geometry" />
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-92" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-80" target="oCt2cY8mjBfgLWMCuckj-100">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
@@ -285,7 +285,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-102" value="总金额" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="420" y="240" width="80" height="40" as="geometry" />
+          <mxGeometry x="450" y="240" width="80" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
