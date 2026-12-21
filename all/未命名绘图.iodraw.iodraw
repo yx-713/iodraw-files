@@ -18,7 +18,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-7" value="供应" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="180" y="220" width="80" height="80" as="geometry" />
+          <mxGeometry x="180" y="210" width="80" height="80" as="geometry" />
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-18" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-2">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
