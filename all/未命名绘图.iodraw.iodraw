@@ -5,7 +5,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="oCt2cY8mjBfgLWMCuckj-2" value="供应商" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="180" y="180" width="100" height="60" as="geometry" />
+          <mxGeometry x="180" y="180" width="80" height="60" as="geometry" />
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-3" value="联系人" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="180" y="-30" width="80" height="40" as="geometry" />
@@ -91,6 +91,9 @@
             <mxPoint x="310" y="380" as="sourcePoint" />
             <mxPoint x="310" y="430" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-43" value="供应商" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="180" y="420" width="80" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
