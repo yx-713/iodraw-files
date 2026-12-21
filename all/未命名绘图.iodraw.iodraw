@@ -244,6 +244,9 @@
         <mxCell id="oCt2cY8mjBfgLWMCuckj-64" value="购买" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="180" y="190" width="80" height="80" as="geometry" />
         </mxCell>
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-136" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-80" target="oCt2cY8mjBfgLWMCuckj-64">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-80" value="订单" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="290" y="170" width="80" height="60" as="geometry" />
         </mxCell>
@@ -298,8 +301,8 @@
         <mxCell id="oCt2cY8mjBfgLWMCuckj-133" value="n" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="125" y="298" width="30" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="oCt2cY8mjBfgLWMCuckj-135" value="Text" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="245" y="248" width="50" height="30" as="geometry" />
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-135" value="n" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="255" y="248" width="30" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
