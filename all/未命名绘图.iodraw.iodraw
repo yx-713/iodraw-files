@@ -5,7 +5,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="oCt2cY8mjBfgLWMCuckj-2" value="供应商" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="-140" y="303" width="80" height="60" as="geometry" />
+          <mxGeometry x="-140" y="320" width="80" height="60" as="geometry" />
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-3" value="联系人" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="-150" y="160" width="80" height="40" as="geometry" />
@@ -50,13 +50,13 @@
             <mxPoint x="130" y="300" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oCt2cY8mjBfgLWMCuckj-28" value="" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="oCt2cY8mjBfgLWMCuckj-19">
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-28" value="" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-2" target="oCt2cY8mjBfgLWMCuckj-19">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="-110" y="310" as="sourcePoint" />
             <mxPoint x="190" y="310" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oCt2cY8mjBfgLWMCuckj-30" value="" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="oCt2cY8mjBfgLWMCuckj-20">
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-30" value="" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-2" target="oCt2cY8mjBfgLWMCuckj-20">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="-110" y="310" as="sourcePoint" />
             <mxPoint x="230" y="330" as="targetPoint" />
