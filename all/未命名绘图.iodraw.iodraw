@@ -236,6 +236,11 @@
             <mxPoint x="480" y="350" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-134" value="1&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="oCt2cY8mjBfgLWMCuckj-88">
+          <mxGeometry x="-0.0078" y="-10" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-64" value="购买" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="180" y="190" width="80" height="80" as="geometry" />
         </mxCell>
@@ -292,6 +297,9 @@
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-133" value="n" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="125" y="298" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-135" value="Text" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="245" y="248" width="50" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
