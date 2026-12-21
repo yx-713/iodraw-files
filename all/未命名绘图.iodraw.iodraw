@@ -364,6 +364,33 @@
         <mxCell id="oCt2cY8mjBfgLWMCuckj-175" value="" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="-240" y="30" width="120" height="80" as="geometry" />
         </mxCell>
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-176" value="customers 客户表&lt;br&gt;CID       客户编号  PK&lt;br&gt;Cname     姓名&lt;br&gt;Csex      性别&lt;br&gt;Caddress  地址&lt;br&gt;Cpostcode 邮编&lt;br&gt;Cphone    电话&lt;br&gt;Clogin    注册名&lt;br&gt;Cpassword 密码" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=12;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="80" y="80" width="300" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-177" value="orders 订单表&lt;br&gt;OID     订单号   PK&lt;br&gt;CID     客户编号 FK&lt;br&gt;Odate   订货日期&lt;br&gt;Oamount 订单金额" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=12;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="620" y="80" width="260" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-178" value="orders_details 订单明细表&lt;br&gt;OID      订单号  PK,FK&lt;br&gt;MID      商品编号 PK,FK&lt;br&gt;quantity 数量&lt;br&gt;amount   金额" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=12;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="80" width="280" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-179" value="supplier 供应商表&lt;br&gt;SID          供应商编号 PK&lt;br&gt;Sname        供应商名称&lt;br&gt;Sdescription 自我描述&lt;br&gt;Sregdate     注册时间&lt;br&gt;Saddress     地址&lt;br&gt;Spostcode    邮编&lt;br&gt;Sphone       联系电话&lt;br&gt;Semail       邮箱地址&lt;br&gt;Slogin       注册名&lt;br&gt;Spassword    密码" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=12;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="80" y="440" width="300" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-180" value="merchandise 商品表&lt;br&gt;MID        商品编号 PK&lt;br&gt;Mname      商品名称&lt;br&gt;Mtype      商品型号&lt;br&gt;Unit_price 单价&lt;br&gt;Storage    库存量&lt;br&gt;brand      商标&lt;br&gt;description 商品描述&lt;br&gt;SID        供应商编号 FK" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=12;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="620" y="440" width="280" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-181" value="1 : n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#333333;strokeWidth=2;fontSize=13;fontStyle=1;endArrow=block;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-176" target="oCt2cY8mjBfgLWMCuckj-177">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-182" value="1 : n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#333333;strokeWidth=2;fontSize=13;fontStyle=1;endArrow=block;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-177" target="oCt2cY8mjBfgLWMCuckj-178">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-183" value="1 : n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#333333;strokeWidth=2;fontSize=13;fontStyle=1;endArrow=block;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-180" target="oCt2cY8mjBfgLWMCuckj-178">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-184" value="1 : n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#333333;strokeWidth=2;fontSize=13;fontStyle=1;endArrow=block;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-179" target="oCt2cY8mjBfgLWMCuckj-180">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
