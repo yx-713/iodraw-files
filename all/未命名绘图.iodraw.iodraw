@@ -240,7 +240,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-64" value="购买" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="180" y="200" width="80" height="80" as="geometry" />
+          <mxGeometry x="180" y="190" width="80" height="80" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
