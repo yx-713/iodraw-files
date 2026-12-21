@@ -313,7 +313,7 @@
             <mxPoint x="130" y="270" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oCt2cY8mjBfgLWMCuckj-142" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="oCt2cY8mjBfgLWMCuckj-2">
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-142" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-153" target="oCt2cY8mjBfgLWMCuckj-2">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="-210" y="340" as="sourcePoint" />
             <mxPoint x="-155" y="315" as="targetPoint" />
@@ -329,12 +329,6 @@
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="-210" y="440" as="sourcePoint" />
             <mxPoint x="-150" y="340" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="oCt2cY8mjBfgLWMCuckj-146" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="80" y="320" as="sourcePoint" />
-            <mxPoint x="130" y="270" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-147" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-154">
