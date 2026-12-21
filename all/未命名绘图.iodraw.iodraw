@@ -161,7 +161,7 @@
         <mxCell id="oCt2cY8mjBfgLWMCuckj-62" value="客户" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="180" y="100" width="80" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="oCt2cY8mjBfgLWMCuckj-65" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-65" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-62">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="240" y="100" as="sourcePoint" />
             <mxPoint x="610" y="370" as="targetPoint" />
@@ -186,7 +186,7 @@
           <mxGeometry x="250" width="80" height="40" as="geometry" />
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-71" value="联系电话" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="610" y="350" width="80" height="40" as="geometry" />
+          <mxGeometry x="150" y="10" width="80" height="40" as="geometry" />
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-72" value="地址" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="580" y="410" width="80" height="40" as="geometry" />
