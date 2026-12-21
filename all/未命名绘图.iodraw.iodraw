@@ -74,10 +74,10 @@
             <mxPoint x="140" y="430" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oCt2cY8mjBfgLWMCuckj-40" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-43">
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-40" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-43" target="oCt2cY8mjBfgLWMCuckj-53">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="310" y="380" as="sourcePoint" />
-            <mxPoint x="370" y="410" as="targetPoint" />
+            <mxPoint x="310" y="430" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-44" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-7" target="oCt2cY8mjBfgLWMCuckj-43">
@@ -127,6 +127,9 @@
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-52" value="订单号" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="530" y="260" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-53" value="&lt;u&gt;供应商编号&lt;/u&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="370" y="390" width="80" height="40" as="geometry" />
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-55" value="商品名称" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="50" y="430" width="80" height="40" as="geometry" />
