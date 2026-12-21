@@ -17,6 +17,11 @@
             <Array as="points" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-116" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="oCt2cY8mjBfgLWMCuckj-6">
+          <mxGeometry x="0.0382" y="3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-7" value="供应" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="30" y="300" width="80" height="80" as="geometry" />
         </mxCell>
