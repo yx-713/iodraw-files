@@ -251,11 +251,16 @@
             <mxPoint x="480" y="350" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-120" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="oCt2cY8mjBfgLWMCuckj-88">
+          <mxGeometry x="-0.1411" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-64" value="购买" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="180" y="190" width="80" height="80" as="geometry" />
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-80" value="订单" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="290" y="170" width="80" height="60" as="geometry" />
+          <mxGeometry x="300" y="170" width="80" height="60" as="geometry" />
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-92" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-80" target="oCt2cY8mjBfgLWMCuckj-100">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
