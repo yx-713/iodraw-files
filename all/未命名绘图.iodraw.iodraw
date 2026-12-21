@@ -92,7 +92,7 @@
             <mxPoint x="310" y="430" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oCt2cY8mjBfgLWMCuckj-43" value="供应商" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-43" value="商品" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="180" y="420" width="80" height="60" as="geometry" />
         </mxCell>
       </root>
