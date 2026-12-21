@@ -4,6 +4,9 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-86" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-2" target="oCt2cY8mjBfgLWMCuckj-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-2" value="供应商" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="-120" y="230" width="80" height="60" as="geometry" />
         </mxCell>
