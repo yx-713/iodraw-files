@@ -17,11 +17,6 @@
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oCt2cY8mjBfgLWMCuckj-107" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="oCt2cY8mjBfgLWMCuckj-6">
-          <mxGeometry x="0.0382" y="1" relative="1" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-7" value="供应" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="30" y="300" width="80" height="80" as="geometry" />
         </mxCell>
@@ -136,11 +131,6 @@
             <mxPoint x="320" y="370" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oCt2cY8mjBfgLWMCuckj-108" value="m" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="oCt2cY8mjBfgLWMCuckj-51">
-          <mxGeometry x="-0.2104" y="-2" relative="1" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-52" value="订单号" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="530" y="260" width="80" height="40" as="geometry" />
         </mxCell>
@@ -244,11 +234,6 @@
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="260" y="340" as="sourcePoint" />
             <mxPoint x="480" y="350" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="oCt2cY8mjBfgLWMCuckj-109" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="oCt2cY8mjBfgLWMCuckj-88">
-          <mxGeometry x="-0.1411" y="-2" relative="1" as="geometry">
-            <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-64" value="购买" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
