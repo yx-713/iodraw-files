@@ -141,7 +141,7 @@
             <mxPoint x="320" y="370" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oCt2cY8mjBfgLWMCuckj-118" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="oCt2cY8mjBfgLWMCuckj-51">
+        <mxCell id="oCt2cY8mjBfgLWMCuckj-118" value="m" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="oCt2cY8mjBfgLWMCuckj-51">
           <mxGeometry x="-0.0326" y="1" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
