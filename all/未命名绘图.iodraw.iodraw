@@ -104,7 +104,7 @@
         <mxCell id="oCt2cY8mjBfgLWMCuckj-45" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="220" y="400" as="sourcePoint" />
-            <mxPoint x="210" y="460" as="targetPoint" />
+            <mxPoint x="190" y="510" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-46" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
@@ -122,7 +122,7 @@
         <mxCell id="oCt2cY8mjBfgLWMCuckj-49" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="220" y="400" as="sourcePoint" />
-            <mxPoint x="240" y="450" as="targetPoint" />
+            <mxPoint x="250" y="510" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-50" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
