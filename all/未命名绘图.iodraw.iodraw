@@ -220,14 +220,14 @@
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-76" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="330" y="300" as="sourcePoint" />
-            <mxPoint x="375" y="250" as="targetPoint" />
+            <mxPoint x="515" y="230" as="sourcePoint" />
+            <mxPoint x="560" y="180" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-77" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="307.5" y="300" as="sourcePoint" />
-            <mxPoint x="352.5" y="250" as="targetPoint" />
+            <mxPoint x="380" y="310" as="sourcePoint" />
+            <mxPoint x="340" y="270" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
