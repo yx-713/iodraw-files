@@ -21,6 +21,7 @@
             <mxPoint x="390" y="230" as="sourcePoint" />
             <mxPoint x="300" y="120" as="targetPoint" />
             <Array as="points">
+              <mxPoint x="300" y="200" />
               <mxPoint x="400" y="210" />
             </Array>
           </mxGeometry>
