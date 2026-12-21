@@ -239,14 +239,8 @@
         <mxCell id="oCt2cY8mjBfgLWMCuckj-64" value="购买" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="180" y="190" width="80" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="oCt2cY8mjBfgLWMCuckj-91" value="" style="endArrow=none;html=1;rounded=0;entryX=-0.021;entryY=0.632;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="oCt2cY8mjBfgLWMCuckj-80">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="260" y="340" as="sourcePoint" />
-            <mxPoint x="438" y="338" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-80" value="订单" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="340" y="310" width="80" height="60" as="geometry" />
+          <mxGeometry x="310" y="310" width="80" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
