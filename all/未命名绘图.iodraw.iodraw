@@ -234,7 +234,7 @@
           <mxGeometry x="410" y="220" width="80" height="60" as="geometry" />
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-80" value="订单" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="280" y="220" width="80" height="60" as="geometry" />
+          <mxGeometry x="100" y="260" width="80" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
