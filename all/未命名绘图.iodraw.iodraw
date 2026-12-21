@@ -365,7 +365,7 @@
           <mxGeometry x="-240" y="30" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-176" value="customers 客户表&lt;br&gt;CID       客户编号  PK&lt;br&gt;Cname     姓名&lt;br&gt;Csex      性别&lt;br&gt;Caddress  地址&lt;br&gt;Cpostcode 邮编&lt;br&gt;Cphone    电话&lt;br&gt;Clogin    注册名&lt;br&gt;Cpassword 密码" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=12;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;" vertex="1" parent="1">
-          <mxGeometry x="80" y="80" width="300" height="200" as="geometry" />
+          <mxGeometry x="600" y="440" width="300" height="200" as="geometry" />
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-177" value="orders 订单表&lt;br&gt;OID     订单号   PK&lt;br&gt;CID     客户编号 FK&lt;br&gt;Odate   订货日期&lt;br&gt;Oamount 订单金额" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=12;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;" vertex="1" parent="1">
           <mxGeometry x="620" y="80" width="260" height="110" as="geometry" />
@@ -377,7 +377,7 @@
           <mxGeometry x="30" y="590" width="300" height="240" as="geometry" />
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-180" value="merchandise 商品表&lt;br&gt;MID        商品编号 PK&lt;br&gt;Mname      商品名称&lt;br&gt;Mtype      商品型号&lt;br&gt;Unit_price 单价&lt;br&gt;Storage    库存量&lt;br&gt;brand      商标&lt;br&gt;description 商品描述&lt;br&gt;SID        供应商编号 FK" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=12;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;" vertex="1" parent="1">
-          <mxGeometry x="620" y="440" width="280" height="200" as="geometry" />
+          <mxGeometry x="650" y="610" width="280" height="200" as="geometry" />
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-181" value="1 : n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#333333;strokeWidth=2;fontSize=13;fontStyle=1;endArrow=block;" edge="1" parent="1" source="oCt2cY8mjBfgLWMCuckj-176" target="oCt2cY8mjBfgLWMCuckj-177">
           <mxGeometry relative="1" as="geometry" />
