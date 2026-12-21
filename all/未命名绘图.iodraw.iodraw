@@ -208,8 +208,8 @@
         </mxCell>
         <mxCell id="oCt2cY8mjBfgLWMCuckj-74" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="420" y="360" as="sourcePoint" />
-            <mxPoint x="470" y="310" as="targetPoint" />
+            <mxPoint x="375" y="310" as="sourcePoint" />
+            <mxPoint x="425" y="260" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
